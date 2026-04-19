@@ -1,0 +1,38 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Strays Game"
+run/main_scene="res://scenes/ui/TitleScreen.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+WorldState="*res://scripts/systems/world_state.gd"
+DialogueBox="*res://scenes/ui/DialogueBox.tscn"
+HUD="*res://scenes/ui/HUD.tscn"
+EndScreen="*res://scenes/ui/EndScreen.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=3
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+environment/default_clear_color=Color(0.22, 0.55, 0.22, 1)

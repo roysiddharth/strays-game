@@ -1,0 +1,17 @@
+[gd_scene format=4 uid="uid://building_scene_strays"]
+
+[ext_resource type="Script" path="res://scripts/props/building.gd" id="1_bldg"]
+[ext_resource type="Texture2D" uid="uid://clo6nub2run2m" path="res://assets/tiles/tilemap_packed.png" id="2_bldg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bldg"]
+size = Vector2(64, 48)
+
+[node name="Building" type="StaticBody2D"]
+script = ExtResource("1_bldg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_bldg")
+region_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_bldg")
